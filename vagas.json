@@ -1,0 +1,546 @@
+[
+ {
+  "cod": "MP-JK8IZ",
+  "cargo": "Auxiliar de Serviços Gerais",
+  "cidade": "Osasco - SP",
+  "modalidade": "Presencial",
+  "contratacao": "Efetivo (CLT)",
+  "secs": [
+   {
+    "t": "Atividades",
+    "itens": [
+     "Fazer café e ir à padaria próxima comprar pão",
+     "Realizar a limpeza do escritório, da sala de espera e do pátio da oficina",
+     "Lavar os banheiros masculino e feminino",
+     "Limpar a cozinha, o vestiário, o banheiro dos mecânicos e a sala de reunião",
+     "Limpar o chão do estoque"
+    ]
+   },
+   {
+    "t": "Requisitos",
+    "itens": [
+     "Experiência na função",
+     "Disponibilidade para tarefas que exigem esforço físico, como esfregar o chão"
+    ]
+   },
+   {
+    "t": "Local de trabalho",
+    "itens": [
+     "Centro, Osasco - SP, presencial"
+    ]
+   },
+   {
+    "t": "Benefícios",
+    "itens": [
+     "Vale transporte"
+    ]
+   }
+  ]
+ },
+ {
+  "cod": "MP-DRS6X",
+  "cargo": "Operador de Máquina de Corte a Laser e Corte de Precisão",
+  "cidade": "Barueri/SP",
+  "modalidade": "Presencial",
+  "contratacao": "Efetivo (CLT)",
+  "secs": [
+   {
+    "t": "Atividades",
+    "itens": [
+     "Operar máquinas de corte a laser e corte manual por faca",
+     "Ler e interpretar desenhos técnicos",
+     "Preparar arquivos digitais",
+     "Programar e configurar máquinas",
+     "Conferir medidas e qualidade das peças"
+    ]
+   },
+   {
+    "t": "Requisitos",
+    "itens": [
+     "Experiência ou formação em área gráfica, comunicação visual, desenho técnico ou corte a laser",
+     "Conhecimento de medidas e conversões",
+     "Informática",
+     "AutoCAD, CorelDRAW ou similares",
+     "Disponibilidade para horas extras, inclusive aos domingos",
+     "Diferenciais: experiência em gráficas, CNC ou plotters de recorte; formação técnica SENAI"
+    ]
+   },
+   {
+    "t": "Local de trabalho",
+    "itens": [
+     "Barueri/SP, presencial"
+    ]
+   }
+  ]
+ },
+ {
+  "cod": "MP-15GZY",
+  "cargo": "Estagiário de Vendas",
+  "cidade": "São Paulo/SP",
+  "modalidade": "Presencial",
+  "contratacao": "Estágio",
+  "secs": [
+   {
+    "t": "Atividades",
+    "itens": [
+     "Atuar no pós-venda",
+     "Atuar em vendas",
+     "Atuar no empacotamento"
+    ]
+   },
+   {
+    "t": "Requisitos",
+    "itens": [
+     "Perfil descolado e comunicativo",
+     "Perfil para vendas"
+    ]
+   },
+   {
+    "t": "Local de trabalho",
+    "itens": [
+     "Jardim Caravelas, São Paulo/SP, presencial"
+    ]
+   }
+  ]
+ },
+ {
+  "cod": "MP-H335B",
+  "cargo": "Projetista - Criação e Projetos em 3D",
+  "cidade": "Barueri - SP",
+  "modalidade": "Presencial",
+  "contratacao": "PJ",
+  "secs": []
+ },
+ {
+  "cod": "MP-H340",
+  "cargo": "Estágio em Marketing, Marketplace e Novos Negócios",
+  "cidade": "São Paulo - SP",
+  "modalidade": "Remoto",
+  "contratacao": "Estágio",
+  "secs": []
+ },
+ {
+  "cod": "MP-H344",
+  "cargo": "Vendedor de Soluções Logisticas - E-comerce",
+  "cidade": "São Paulo - SP",
+  "modalidade": "Remoto",
+  "contratacao": "PJ",
+  "secs": []
+ },
+ {
+  "cod": "MP-H347",
+  "cargo": "Assistente de PCP",
+  "cidade": "Itapevi - SP",
+  "modalidade": "Presencial",
+  "contratacao": "Efetivo (CLT)",
+  "secs": []
+ },
+ {
+  "cod": "MP-H355",
+  "cargo": "Consultor Comercial - Precatórios",
+  "cidade": "Republica - SP",
+  "modalidade": "Presencial",
+  "contratacao": "PJ",
+  "secs": [
+   {
+    "t": "Atividades",
+    "itens": [
+     "Prospecção de clientes",
+     "Atendimento",
+     "Negociação"
+    ]
+   },
+   {
+    "t": "Requisitos",
+    "itens": [
+     "Experiência em vendas",
+     "Diferenciais: experiência em vendas de consórcios ou mercado imobiliário"
+    ]
+   },
+   {
+    "t": "Local de trabalho",
+    "itens": [
+     "República, São Paulo (SP), presencial"
+    ]
+   }
+  ]
+ },
+ {
+  "cod": "MP-H358",
+  "cargo": "Assistente de Performance",
+  "cidade": "Alphaville - SP",
+  "modalidade": "Remoto",
+  "contratacao": "PJ",
+  "secs": [
+   {
+    "t": "Atividades",
+    "itens": [
+     "Apoio em campanhas de Meta Ads e Google Ads",
+     "Acompanhamento de métricas",
+     "Elaboração de relatórios"
+    ]
+   },
+   {
+    "t": "Requisitos",
+    "itens": [
+     "Noções de mídia paga",
+     "Conhecimento em Excel ou Google Planilhas",
+     "Organização e facilidade com números"
+    ]
+   },
+   {
+    "t": "Local de trabalho",
+    "itens": [
+     "Alphaville, SP - Remoto"
+    ]
+   },
+   {
+    "t": "Benefícios",
+    "itens": [
+     "Assistência odontológica",
+     "Plataforma de desenvolvimento",
+     "Total Pass",
+     "Telemedicina"
+    ]
+   }
+  ]
+ },
+ {
+  "cod": "MP-H359",
+  "cargo": "Assistente de Criação",
+  "cidade": "Alphaville - SP",
+  "modalidade": "Remoto",
+  "contratacao": "PJ",
+  "secs": []
+ },
+ {
+  "cod": "MP-H360",
+  "cargo": "Analista de RH Sr",
+  "cidade": "",
+  "modalidade": "",
+  "contratacao": "Efetivo (CLT)",
+  "secs": []
+ },
+ {
+  "cod": "MP-H361",
+  "cargo": "Consultor de Vendas Externas - Automotivo",
+  "cidade": "",
+  "modalidade": "",
+  "contratacao": "PJ",
+  "secs": []
+ },
+ {
+  "cod": "MP-H362",
+  "cargo": "Analista de RH Pleno",
+  "cidade": "Cajamar/SP",
+  "modalidade": "Presencial",
+  "contratacao": "Efetivo (CLT)",
+  "secs": [
+   {
+    "t": "Atividades",
+    "itens": [
+     "Conduzir recrutamento e seleção de ponta a ponta",
+     "Apoiar os processos de admissão, onboarding e offboarding",
+     "Apoiar as rotinas de Departamento Pessoal",
+     "Apoiar o levantamento de necessidades de treinamento (LNT) e a gestão de treinamentos",
+     "Acompanhar a avaliação de desempenho e o PDI",
+     "Apoiar as ações de clima organizacional",
+     "Acompanhar e gerar indicadores de RH",
+     "Apoiar a elaboração e a atualização de políticas internas",
+     "Apoiar auditorias (OEA, ABVTEX)"
+    ]
+   },
+   {
+    "t": "Requisitos",
+    "itens": [
+     "Ensino superior completo em Psicologia, Administração, Gestão de RH ou áreas correlatas",
+     "Experiência generalista como Analista de RH",
+     "Experiência comprovada em recrutamento e seleção",
+     "Conhecimento em Departamento Pessoal",
+     "Vivência em DHO, T&D e indicadores de RH",
+     "Excel intermediário",
+     "Disponibilidade para trabalho presencial diário"
+    ]
+   },
+   {
+    "t": "Local de trabalho",
+    "itens": [
+     "Parque Empresarial Anhanguera, Cajamar/SP, presencial"
+    ]
+   },
+   {
+    "t": "Benefícios",
+    "itens": [
+     "Convênio médico Unimed (100% subsidiado para o titular; dependentes com coparticipação)",
+     "Convênio odontológico",
+     "Vale-alimentação",
+     "Vale-refeição",
+     "Bônus de assiduidade",
+     "Vale-transporte",
+     "TotalPass",
+     "Seguro de vida",
+     "PLR anual conforme regras e critérios da empresa"
+    ]
+   }
+  ]
+ },
+ {
+  "cod": "MP-SP5OO",
+  "cargo": "Comprador(a) Técnico(a) Industrial",
+  "cidade": "Itapevi - SP",
+  "modalidade": "Presencial",
+  "contratacao": "Efetivo (CLT)",
+  "secs": [
+   {
+    "t": "Atividades",
+    "itens": [
+     "Realizar compras de materiais elétricos, mecânicos, componentes, peças e serviços de manutenção industrial",
+     "Interpretar desenhos técnicos e especificações",
+     "Prospectar e negociar com fornecedores",
+     "Buscar redução de custos",
+     "Acompanhar pedidos e prazos",
+     "Elaborar controles, relatórios e indicadores"
+    ]
+   },
+   {
+    "t": "Requisitos",
+    "itens": [
+     "Nível pleno ou sênior",
+     "Experiência em compras técnicas, preferencialmente industrial",
+     "Conhecimento de materiais de manutenção mecânica e elétrica",
+     "Leitura de desenhos técnicos",
+     "Facilidade com cálculos e conversões",
+     "Excel avançado",
+     "Forte capacidade de negociação",
+     "Perfil analítico, organizado e proativo",
+     "Diferenciais: TOTVS Protheus; formação técnica em Mecânica, Elétrica, Eletromecânica ou áreas correlatas; experiência em homologação de fornecedores"
+    ]
+   },
+   {
+    "t": "Local de trabalho",
+    "itens": [
+     "Itapevi - SP, presencial"
+    ]
+   },
+   {
+    "t": "Benefícios",
+    "itens": [
+     "Café da manhã com fruta",
+     "Cesta básica física",
+     "Suco nas refeições",
+     "Atendimento médico quinzenal na empresa",
+     "Convênios opcionais extensivos aos familiares (odontológico, farmácia e oftalmológico)",
+     "Seguro de vida",
+     "Associação ao SESI",
+     "Parcerias comerciais e educacionais",
+     "Área de descanso e ambiente acolhedor",
+     "Confraternização e lembrança aos aniversariantes do mês",
+     "Oportunidades de desenvolvimento e crescimento profissional"
+    ]
+   }
+  ]
+ },
+ {
+  "cod": "MP-I08E6",
+  "cargo": "Analista Administrativo de Vendas",
+  "cidade": "Itapevi – SP",
+  "modalidade": "Presencial",
+  "contratacao": "Efetivo (CLT)",
+  "secs": [
+   {
+    "t": "Atividades",
+    "itens": [
+     "Lançamento, conferência e acompanhamento de pedidos",
+     "Suporte aos representantes comerciais",
+     "Controle da carteira de pedidos e dos prazos de entrega",
+     "Follow-up com PCP e gerências",
+     "Atendimento ao cliente/SAC",
+     "Acompanhamento de transportadoras e Expedição",
+     "Utilização de ERP",
+     "Elaboração de planilhas, relatórios e indicadores"
+    ]
+   },
+   {
+    "t": "Requisitos",
+    "itens": [
+     "Experiência administrativa de vendas (preferência industrial)",
+     "Experiência com ERP",
+     "Excel intermediário a avançado",
+     "Experiência em atendimento ao cliente",
+     "Boa comunicação",
+     "Organização",
+     "Diferenciais: TOTVS Protheus, PCP/logística"
+    ]
+   },
+   {
+    "t": "Local de trabalho",
+    "itens": [
+     "Itapevi – SP, presencial"
+    ]
+   },
+   {
+    "t": "Benefícios",
+    "itens": [
+     "Café da manhã com fruta",
+     "Cesta básica física",
+     "Suco no horário das refeições",
+     "Atendimento médico quinzenal na empresa",
+     "Convênios opcionais extensivos aos familiares: odontológico, farmácia e oftalmológico",
+     "Seguro de vida",
+     "Associação ao SESI",
+     "Parcerias comerciais e educacionais",
+     "Área de descanso e ambiente acolhedor",
+     "Confraternização e lembrança aos aniversariantes do mês",
+     "Projeto Trilha: oportunidades de desenvolvimento e crescimento profissional"
+    ]
+   }
+  ]
+ },
+ {
+  "cod": "MP-VEXT2",
+  "cargo": "Vendedor Externo - Canal alimentar - Zona Sul",
+  "cidade": "Zona Leste - SP",
+  "modalidade": "Presencial",
+  "contratacao": "PJ",
+  "secs": []
+ },
+ {
+  "cod": "MP-VEXT3",
+  "cargo": "Vendedor Externo - Canal alimentar - Zona Norte",
+  "cidade": "Zona Norte - SP",
+  "modalidade": "Presencial",
+  "contratacao": "PJ",
+  "secs": []
+ },
+ {
+  "cod": "MP-B53L3",
+  "cargo": "Comercial Interno – Gestão de Carteira Empresarial",
+  "cidade": "Campinas/SP",
+  "modalidade": "Presencial",
+  "contratacao": "Efetivo (CLT)",
+  "secs": [
+   {
+    "t": "Atividades",
+    "itens": [
+     "Atender as empresas da carteira e acompanhar suas demandas comerciais",
+     "Identificar oportunidades de ajuste de planos e contratação de serviços",
+     "Acompanhar propostas e dar retorno aos clientes",
+     "Registrar as negociações no sistema"
+    ]
+   },
+   {
+    "t": "Requisitos",
+    "itens": [
+     "Boa comunicação e facilidade no relacionamento com clientes",
+     "Organização para acompanhar solicitações, propostas e retornos",
+     "Resiliência para lidar com objeções e trabalhar com metas",
+     "Conhecimentos básicos de informática, internet, e-mail e planilhas",
+     "Disponibilidade para atuar presencialmente em Campinas",
+     "Experiência em telecomunicações dispensada"
+    ]
+   },
+   {
+    "t": "Local de trabalho",
+    "itens": [
+     "Taquaral, Campinas/SP, presencial"
+    ]
+   },
+   {
+    "t": "Benefícios",
+    "itens": [
+     "Vale-transporte em dinheiro",
+     "Vale-refeição",
+     "Convênio odontológico",
+     "TotalPass sem custo"
+    ]
+   }
+  ]
+ },
+ {
+  "cod": "MP-NKXTQ",
+  "cargo": "Comercial Interno – Fibra Óptica Empresarial",
+  "cidade": "Campinas/SP",
+  "modalidade": "Presencial",
+  "contratacao": "Efetivo (CLT)",
+  "secs": [
+   {
+    "t": "Atividades",
+    "itens": [
+     "Prospectar empresas e apresentar soluções de internet fixa por fibra óptica",
+     "Entender as necessidades de conexão dos clientes e apresentar os planos adequados",
+     "Consultar no sistema a disponibilidade do serviço no endereço do cliente",
+     "Registrar contatos e acompanhar negociações",
+     "Encaminhar solicitações de contratação"
+    ]
+   },
+   {
+    "t": "Requisitos",
+    "itens": [
+     "Boa comunicação verbal e escrita",
+     "Desenvoltura para abordar clientes",
+     "Resiliência para lidar com recusas e trabalhar com metas",
+     "Conhecimentos básicos de informática",
+     "Disponibilidade para trabalhar presencialmente em Campinas/SP",
+     "Experiência em telecomunicações não é necessária"
+    ]
+   },
+   {
+    "t": "Local de trabalho",
+    "itens": [
+     "Região do Taquaral, Campinas/SP, presencial"
+    ]
+   },
+   {
+    "t": "Benefícios",
+    "itens": [
+     "Vale-transporte em dinheiro",
+     "Vale-refeição",
+     "Convênio odontológico",
+     "TotalPass sem custo para o colaborador"
+    ]
+   }
+  ]
+ },
+ {
+  "cod": "MP-ZG1RG",
+  "cargo": "Comercial Interno – Portabilidade Empresarial",
+  "cidade": "Campinas/SP",
+  "modalidade": "Presencial",
+  "contratacao": "Efetivo (CLT)",
+  "secs": [
+   {
+    "t": "Atividades",
+    "itens": [
+     "Fazer contato ativo com empresas do mailing",
+     "Entender as necessidades de telefonia e apresentar propostas de portabilidade",
+     "Explicar condições comerciais, negociar e acompanhar retornos",
+     "Registrar tratativas e encaminhar solicitações de portabilidade pelo sistema"
+    ]
+   },
+   {
+    "t": "Requisitos",
+    "itens": [
+     "Boa comunicação e desenvoltura para contatos ativos",
+     "Resiliência para lidar com recusas",
+     "Organização para acompanhar retornos",
+     "Conhecimentos básicos de informática, internet, e-mail e planilhas",
+     "Disponibilidade para atuar presencialmente em Campinas",
+     "Experiência em telecomunicações dispensada"
+    ]
+   },
+   {
+    "t": "Local de trabalho",
+    "itens": [
+     "Taquaral, Campinas/SP – Presencial"
+    ]
+   },
+   {
+    "t": "Benefícios",
+    "itens": [
+     "Convênio odontológico Uniodonto",
+     "TotalPass sem custo"
+    ]
+   }
+  ]
+ }
+]
