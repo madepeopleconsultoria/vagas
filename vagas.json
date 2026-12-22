@@ -245,6 +245,7 @@
      "Apoiar o levantamento de necessidades de treinamento (LNT) e a gestão de treinamentos",
      "Acompanhar a avaliação de desempenho e o PDI",
      "Apoiar as ações de clima organizacional",
+     "Atuar com cargos e salários",
      "Acompanhar e gerar indicadores de RH",
      "Apoiar a elaboração e a atualização de políticas internas",
      "Apoiar auditorias (OEA, ABVTEX)"
@@ -537,6 +538,8 @@
    {
     "t": "Benefícios",
     "itens": [
+     "Vale-transporte em dinheiro",
+     "Vale-refeição",
      "Convênio odontológico Uniodonto",
      "TotalPass sem custo"
     ]
