@@ -1,5 +1,13 @@
 [
  {
+  "cod": "MP-VHVEQ",
+  "cargo": "Operador(a) de Máquina Router CNC",
+  "cidade": "Barueri/SP",
+  "modalidade": "",
+  "contratacao": "Efetivo (CLT)",
+  "secs": []
+ },
+ {
   "cod": "MP-JK8IZ",
   "cargo": "Auxiliar de Serviços Gerais",
   "cidade": "Osasco - SP",
@@ -36,6 +44,14 @@
     ]
    }
   ]
+ },
+ {
+  "cod": "MP-AR49U",
+  "cargo": "Projetista — Arquiteto(a)",
+  "cidade": "Barueri/SP",
+  "modalidade": "",
+  "contratacao": "PJ",
+  "secs": []
  },
  {
   "cod": "MP-DRS6X",
@@ -318,6 +334,14 @@
   ]
  },
  {
+  "cod": "MP-KIN33",
+  "cargo": "Especificador(a) Técnico(a) Comercial",
+  "cidade": "Barueri/SP",
+  "modalidade": "",
+  "contratacao": "PJ",
+  "secs": []
+ },
+ {
   "cod": "MP-SP5OO",
   "cargo": "Comprador(a) Técnico(a) Industrial",
   "cidade": "Itapevi - SP",
@@ -428,6 +452,14 @@
     ]
    }
   ]
+ },
+ {
+  "cod": "MP-06ATN",
+  "cargo": "Analista de Marketing",
+  "cidade": "Barueri/SP",
+  "modalidade": "",
+  "contratacao": "PJ",
+  "secs": []
  },
  {
   "cod": "MP-VEXT2",
@@ -577,5 +609,13 @@
     ]
    }
   ]
+ },
+ {
+  "cod": "MP-7R9BW",
+  "cargo": "Consultor(a) Comercial B2B",
+  "cidade": "Barueri/SP",
+  "modalidade": "",
+  "contratacao": "PJ",
+  "secs": []
  }
 ]
