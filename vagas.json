@@ -211,7 +211,38 @@
   "cidade": "Alphaville - SP",
   "modalidade": "Remoto",
   "contratacao": "PJ",
-  "secs": []
+  "secs": [
+   {
+    "t": "Atividades",
+    "itens": [
+     "Apoiar campanhas de Meta Ads e Google Ads",
+     "Acompanhar métricas e elaborar relatórios"
+    ]
+   },
+   {
+    "t": "Requisitos",
+    "itens": [
+     "Noções de mídia paga",
+     "Conhecimento em Excel ou Google Planilhas",
+     "Organização e facilidade com números"
+    ]
+   },
+   {
+    "t": "Local de trabalho",
+    "itens": [
+     "Alphaville, SP - Remoto"
+    ]
+   },
+   {
+    "t": "Benefícios",
+    "itens": [
+     "Assistência odontológica (após 3 meses)",
+     "Plataforma de desenvolvimento (após 3 meses)",
+     "Total Pass (após 3 meses)",
+     "Telemedicina (após 3 meses)"
+    ]
+   }
+  ]
  },
  {
   "cod": "MP-H360",
