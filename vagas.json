@@ -1,13 +1,5 @@
 [
  {
-  "cod": "MP-VHVEQ",
-  "cargo": "Operador(a) de Máquina Router CNC",
-  "cidade": "Barueri/SP",
-  "modalidade": "",
-  "contratacao": "Efetivo (CLT)",
-  "secs": []
- },
- {
   "cod": "MP-JK8IZ",
   "cargo": "Auxiliar de Serviços Gerais",
   "cidade": "Osasco - SP",
@@ -44,14 +36,6 @@
     ]
    }
   ]
- },
- {
-  "cod": "MP-AR49U",
-  "cargo": "Projetista — Arquiteto(a)",
-  "cidade": "Barueri/SP",
-  "modalidade": "",
-  "contratacao": "PJ",
-  "secs": []
  },
  {
   "cod": "MP-DRS6X",
@@ -459,15 +443,74 @@
   "cidade": "Barueri/SP",
   "modalidade": "",
   "contratacao": "PJ",
-  "secs": []
+  "secs": [
+   {
+    "t": "Atividades",
+    "itens": [
+     "Planejar e acompanhar o calendário de marketing e conteúdo.",
+     "Produzir conteúdos para redes sociais, site, e-mails e materiais comerciais.",
+     "Traduzir informações técnicas em conteúdos claros para clientes e parceiros.",
+     "Divulgar produtos, aplicações e cases de obras realizadas.",
+     "Organizar a produção de fotos, vídeos e depoimentos.",
+     "Apoiar campanhas de geração de leads e acompanhar os resultados.",
+     "Desenvolver materiais para relacionamento com arquitetos, engenheiros e empresas.",
+     "Atuar em conjunto com o comercial para avaliar a qualidade das oportunidades geradas.",
+     "Apoiar a divulgação e a participação da empresa em eventos e feiras.",
+     "Acompanhar indicadores e propor melhorias nas ações.",
+     "Coordenar demandas com fornecedores e parceiros de comunicação."
+    ]
+   },
+   {
+    "t": "Requisitos",
+    "itens": [
+     "Formação em Marketing, Publicidade e Propaganda, Comunicação ou áreas relacionadas.",
+     "Experiência com marketing digital, produção de conteúdo e redes sociais.",
+     "Boa redação e capacidade de adaptar a comunicação a diferentes públicos.",
+     "Conhecimento em Canva ou ferramentas similares.",
+     "Familiaridade com indicadores digitais e geração de leads.",
+     "Organização para conduzir demandas e acompanhar prazos.",
+     "Perfil criativo, organizado e proativo, com visão de negócio e facilidade para trabalhar em conjunto com as áreas técnica e comercial.",
+     "Diferenciais: Experiência com marketing B2B, indústria, arquitetura ou construção civil; conhecimento em tráfego pago, CRM e edição de vídeos; vivência com divulgação de produtos técnicos e cases de projetos."
+    ]
+   },
+   {
+    "t": "Local de trabalho",
+    "itens": [
+     "Chácaras Marco, Barueri/SP"
+    ]
+   }
+  ]
  },
  {
   "cod": "MP-VEXT2",
   "cargo": "Vendedor Externo - Canal alimentar - Zona Sul",
-  "cidade": "Zona Leste - SP",
+  "cidade": "Zona Sul - SP",
   "modalidade": "Presencial",
   "contratacao": "PJ",
-  "secs": []
+  "secs": [
+   {
+    "t": "Atividades",
+    "itens": [
+     "Atendimento de varejo, mercadinhos, padarias, lojas de conveniência, mercearias, casas de doces e lojas de festas"
+    ]
+   },
+   {
+    "t": "Requisitos",
+    "itens": [
+     "Experiência com vendas externas, atendimento comercial ou relacionamento com clientes",
+     "Vivência no atendimento a pequenos comerciantes",
+     "Experiência no segmento de varejo, alimentos, bebidas ou distribuição",
+     "Conhecimento da rotina de pequenos comércios",
+     "Experiência com prospecção, carteira de clientes e vendas"
+    ]
+   },
+   {
+    "t": "Local de trabalho",
+    "itens": [
+     "Zona Sul, São Paulo - SP, presencial"
+    ]
+   }
+  ]
  },
  {
   "cod": "MP-VEXT3",
@@ -475,7 +518,30 @@
   "cidade": "Zona Norte - SP",
   "modalidade": "Presencial",
   "contratacao": "PJ",
-  "secs": []
+  "secs": [
+   {
+    "t": "Atividades",
+    "itens": [
+     "Atendimento de varejo, mercadinhos, padarias, lojas de conveniência, mercearias, casas de doces e lojas de festas"
+    ]
+   },
+   {
+    "t": "Requisitos",
+    "itens": [
+     "Experiência com vendas externas, atendimento comercial ou relacionamento com clientes",
+     "Vivência no atendimento a pequenos comerciantes",
+     "Experiência no segmento de varejo, alimentos, bebidas ou distribuição",
+     "Conhecimento da rotina de pequenos comércios",
+     "Experiência com prospecção, carteira de clientes e vendas"
+    ]
+   },
+   {
+    "t": "Local de trabalho",
+    "itens": [
+     "Zona Norte, São Paulo - SP, presencial"
+    ]
+   }
+  ]
  },
  {
   "cod": "MP-B53L3",
