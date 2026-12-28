@@ -167,14 +167,6 @@
   ]
  },
  {
-  "cod": "MP-H360",
-  "cargo": "Analista de RH Sr",
-  "cidade": "",
-  "modalidade": "",
-  "contratacao": "Efetivo (CLT)",
-  "secs": []
- },
- {
   "cod": "MP-H359",
   "cargo": "Assistente de Criação",
   "cidade": "Alphaville - SP",
@@ -210,21 +202,6 @@
     "t": "Local de trabalho",
     "itens": [
      "Alphaville - SP · Remoto"
-    ]
-   }
-  ]
- },
- {
-  "cod": "MP-H347",
-  "cargo": "Assistente de PCP",
-  "cidade": "Itapevi - SP",
-  "modalidade": "Presencial",
-  "contratacao": "Efetivo (CLT)",
-  "secs": [
-   {
-    "t": "Local de trabalho",
-    "itens": [
-     "Itapevi - SP · Presencial"
     ]
    }
   ]
