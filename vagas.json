@@ -460,14 +460,6 @@
   ]
  },
  {
-  "cod": "MP-H361",
-  "cargo": "Consultor de Vendas Externas - Automotivo",
-  "cidade": "",
-  "modalidade": "",
-  "contratacao": "PJ",
-  "secs": []
- },
- {
   "cod": "MP-7R9BW",
   "cargo": "Consultor(a) Comercial B2B",
   "cidade": "Barueri/SP",
@@ -687,6 +679,58 @@
     "t": "Local de trabalho",
     "itens": [
      "São Paulo - SP · Remoto"
+    ]
+   }
+  ]
+ },
+ {
+  "cod": "MP-H361",
+  "cargo": "Executivo(a) Comercial Externo",
+  "cidade": "São Paulo/SP",
+  "modalidade": "Presencial",
+  "contratacao": "PJ",
+  "secs": [
+   {
+    "t": "Atividades",
+    "itens": [
+     "Prospectar revendas por ligação, WhatsApp, e-mail e visitas presenciais",
+     "Registrar e gerir todo o funil no Pipefy, da lista ao desembolso",
+     "Visitar as lojas, conhecer o lojista e a operação e reunir a documentação para a análise de crédito",
+     "Apresentar o produto, negociar e conduzir a proposta até o desembolso, junto com a área de crédito",
+     "Acompanhar os clientes após o desembolso e gerar renovações, recompras e indicações",
+     "Reportar resultados, pipeline e percepções de mercado à liderança"
+    ]
+   },
+   {
+    "t": "Requisitos",
+    "itens": [
+     "Experiência comercial com prospecção ativa, de preferência externa e B2B",
+     "Vivência no mercado automotivo: revendas, financiamento de veículos, seguros, F&I ou serviços para lojistas",
+     "Veículo próprio e CNH B ativa",
+     "Disponibilidade para rotina externa diária em São Paulo e Grande SP"
+    ]
+   },
+   {
+    "t": "Diferenciais",
+    "itens": [
+     "Relacionamento com donos de revendas multimarcas em SP",
+     "Experiência com crédito, financiamento de veículos (bancos e financeiras) ou floor plan",
+     "Uso de CRM ou Pipefy e organização de funil",
+     "Vivência em startup, fintech ou operação em fase inicial",
+     "Ensino superior em Administração, Economia, Marketing ou áreas afins"
+    ]
+   },
+   {
+    "t": "Benefícios",
+    "itens": [
+     "Ajuda de custo para deslocamento. Possibilidade de participação societária (partnership) para quem se destacar, em percentual a negociar",
+     "Não é oferecida na contratação"
+    ]
+   },
+   {
+    "t": "Local de trabalho",
+    "itens": [
+     "São Paulo/SP · Presencial"
     ]
    }
   ]
